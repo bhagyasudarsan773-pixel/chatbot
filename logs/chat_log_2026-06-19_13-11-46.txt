@@ -1,0 +1,12 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 13:11:46
+==================================================
+
+[2026-06-19 13:11:47] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 13:12:08] [User] (Keyboard): tell me the weather
+[2026-06-19 13:12:09] [AI Assistant] (System): [Network Error. Falling back to offline mode] You said: 'tell me the weather'. I am running offline right now. Try asking me for a joke, the time, or a calculation!
+[2026-06-19 13:12:20] [User] (Keyboard): tell a joke
+[2026-06-19 13:12:21] [AI Assistant] (System): [Network Error. Falling back to offline mode] Why did the scarecrow win an award? Because he was outstanding in his field!
+[2026-06-19 13:12:31] [User] (Keyboard): 2+8
+[2026-06-19 13:12:32] [AI Assistant] (System): [Network Error. Falling back to offline mode] The calculation of 2+8 equals 10.

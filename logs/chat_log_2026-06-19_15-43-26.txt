@@ -1,0 +1,14 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 15:43:26
+==================================================
+
+[2026-06-19 15:43:28] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 15:43:41] [User] (Keyboard): unmute
+[2026-06-19 15:43:41] [AI Assistant] (System): Speech output has been enabled. I will read responses aloud.
+[2026-06-19 15:44:00] [User] (Keyboard): capital of america
+[2026-06-19 15:44:03] [AI Assistant] (System): The capital of the United States of America is Washington D.C. Short for District of Columbia.
+[2026-06-19 15:44:40] [User] (Keyboard): unmute
+[2026-06-19 15:44:40] [AI Assistant] (System): Speech output has been enabled. I will read responses aloud.
+[2026-06-19 15:44:50] [User] (Keyboard): capital of india
+[2026-06-19 15:44:51] [AI Assistant] (System): The capital of India is New Delhi.

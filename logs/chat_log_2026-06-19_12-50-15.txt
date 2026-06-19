@@ -1,0 +1,12 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 12:50:15
+==================================================
+
+[2026-06-19 12:50:20] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 12:51:10] [User] (Voice): can you tell me the weather
+[2026-06-19 12:51:10] [AI Assistant] (System): I hear you, but my offline capabilities are limited. To unlock my full conversational intelligence, please add a valid GEMINI_API_KEY to your .env file.
+[2026-06-19 12:51:21] [User] (Keyboard): okay
+[2026-06-19 12:51:21] [AI Assistant] (System): Interesting! As an offline chatbot, I can't look that up, but I can tell you a joke or calculate numbers. Just ask!
+[2026-06-19 13:00:15] [User] (Keyboard): tell me the weather
+[2026-06-19 13:00:15] [AI Assistant] (System): I hear you, but my offline capabilities are limited. To unlock my full conversational intelligence, please add a valid GEMINI_API_KEY to your .env file.

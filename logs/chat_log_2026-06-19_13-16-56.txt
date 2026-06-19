@@ -1,0 +1,10 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 13:16:56
+==================================================
+
+[2026-06-19 13:16:57] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 13:17:10] [User] (Keyboard): tell the weather
+[2026-06-19 13:17:11] [AI Assistant] (System): [Connection Error. Falling back to offline mode] I'm not connected to the internet/Gemini right now, but I recorded your input: 'tell the weather'.
+[2026-06-19 13:18:18] [User] (Keyboard): 2+8
+[2026-06-19 13:18:19] [AI Assistant] (System): [Connection Error. Falling back to offline mode] The calculation of 2+8 equals 10.

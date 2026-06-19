@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Session - 2026-06-19_17-50-54</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --user-bg: #0078d4;
+            --user-text: #ffffff;
+            --bot-bg: #2d2d30;
+            --bot-text: #e0e0e0;
+            --timestamp-color: #888888;
+            --container-bg: #1e1e1e;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .chat-container {
+            width: 100%;
+            max-width: 800px;
+            background-color: var(--container-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .session-header {
+            text-align: center;
+            border-bottom: 1px solid #333;
+            padding-bottom: 15px;
+            margin-bottom: 10px;
+        }
+        .session-header h2 {
+            margin: 0 0 5px 0;
+            color: #0078d4;
+        }
+        .session-header p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--timestamp-color);
+        }
+        .message-row {
+            display: flex;
+            width: 100%;
+            margin-bottom: 5px;
+        }
+        .message-row.user {
+            justify-content: flex-end;
+        }
+        .message-row.bot {
+            justify-content: flex-start;
+        }
+        .message-bubble {
+            max-width: 70%;
+            padding: 12px 16px;
+            border-radius: 18px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+            position: relative;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        .message-row.user .message-bubble {
+            background-color: var(--user-bg);
+            color: var(--user-text);
+            border-bottom-right-radius: 4px;
+        }
+        .message-row.bot .message-bubble {
+            background-color: var(--bot-bg);
+            color: var(--bot-text);
+            border-bottom-left-radius: 4px;
+        }
+        .meta-info {
+            font-size: 0.75rem;
+            margin-top: 5px;
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        .message-row.bot .meta-info {
+            color: var(--timestamp-color);
+        }
+        .source-tag {
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="session-header">
+            <h2>AI Assistant Chat Log</h2>
+            <p>Session Started: 2026-06-19 17:50:54</p>
+        </div>
+        <div id="chat-messages">
+            <div class="message-row bot">
+                <div class="message-bubble">
+                    <div>Hello! I am ready. How can I assist you today?</div>
+                    <div class="meta-info">
+                        <span class="source-tag">System</span>
+                        <span>2026-06-19 17:50:55</span>
+                    </div>
+                </div>
+            </div>
+            <div class="message-row user">
+                <div class="message-bubble">
+                    <div>capital of india</div>
+                    <div class="meta-info">
+                        <span class="source-tag">Keyboard</span>
+                        <span>2026-06-19 17:51:11</span>
+                    </div>
+                </div>
+            </div>
+            <div class="message-row bot">
+                <div class="message-bubble">
+                    <div>The capital of India is New Delhi.</div>
+                    <div class="meta-info">
+                        <span class="source-tag">System</span>
+                        <span>2026-06-19 17:51:12</span>
+                    </div>
+                </div>
+            </div>
+            <div class="message-row user">
+                <div class="message-bubble">
+                    <div>who is the Prime Minister of India</div>
+                    <div class="meta-info">
+                        <span class="source-tag">Voice</span>
+                        <span>2026-06-19 17:51:27</span>
+                    </div>
+                </div>
+            </div>
+            <div class="message-row bot">
+                <div class="message-bubble">
+                    <div>As of my knowledge cutoff in 2023, Narendra Modi is the Prime Minister of India.</div>
+                    <div class="meta-info">
+                        <span class="source-tag">System</span>
+                        <span>2026-06-19 17:51:28</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

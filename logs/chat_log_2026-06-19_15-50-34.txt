@@ -1,0 +1,14 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 15:50:34
+==================================================
+
+[2026-06-19 15:50:36] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 16:05:46] [User] (Keyboard): what is the colour of apple
+[2026-06-19 16:05:51] [AI Assistant] (System): Apples come in a variety of colors, including red, green, yellow, and sometimes even a mix of these shades, depending on the type and ripeness.
+[2026-06-19 16:06:13] [User] (Keyboard): unmute
+[2026-06-19 16:06:13] [AI Assistant] (System): Speech output has been enabled. I will read responses aloud.
+[2026-06-19 16:06:16] [User] (Keyboard): what is the colour of apple
+[2026-06-19 16:06:17] [AI Assistant] (System): A simple question with a complex answer - apples can be many colors, but often people think of them as red.
+[2026-06-19 16:06:32] [User] (Keyboard): give the output in voice
+[2026-06-19 16:06:33] [AI Assistant] (System): "A simple question with a complex answer - apples can be many colors, but often people think of them as red."

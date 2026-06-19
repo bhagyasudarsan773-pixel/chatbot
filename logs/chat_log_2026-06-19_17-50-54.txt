@@ -1,0 +1,10 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 17:50:54
+==================================================
+
+[2026-06-19 17:50:55] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 17:51:11] [User] (Keyboard): capital of india
+[2026-06-19 17:51:12] [AI Assistant] (System): The capital of India is New Delhi.
+[2026-06-19 17:51:27] [User] (Voice): who is the Prime Minister of India
+[2026-06-19 17:51:28] [AI Assistant] (System): As of my knowledge cutoff in 2023, Narendra Modi is the Prime Minister of India.

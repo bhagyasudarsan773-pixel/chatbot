@@ -1,0 +1,8 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 17:39:47
+==================================================
+
+[2026-06-19 17:39:48] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 17:40:08] [User] (Keyboard): tell me the capital of india ?
+[2026-06-19 17:40:10] [AI Assistant] (System): [Connection Error. Falling back to offline mode] Interesting! As an offline chatbot, I can't look that up, but I can tell you a joke or calculate numbers. Just ask!

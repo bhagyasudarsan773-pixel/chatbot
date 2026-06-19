@@ -1,0 +1,8 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 17:44:52
+==================================================
+
+[2026-06-19 17:44:53] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 17:45:12] [User] (Keyboard): tell the capital of india
+[2026-06-19 17:45:14] [AI Assistant] (System): The capital of India is New Delhi.

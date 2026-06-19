@@ -1,0 +1,14 @@
+==================================================
+CHATBOT SESSION LOG
+Started At: 2026-06-19 13:08:16
+==================================================
+
+[2026-06-19 13:08:17] [AI Assistant] (System): Hello! I am ready. How can I assist you today?
+[2026-06-19 13:08:35] [User] (Keyboard): can you tell me the weather
+[2026-06-19 13:08:36] [AI Assistant] (System): [Network Error. Falling back to offline mode] You said: 'can you tell me the weather'. I am running offline right now. Try asking me for a joke, the time, or a calculation!
+[2026-06-19 13:08:51] [User] (Keyboard): who is our prime minister
+[2026-06-19 13:08:51] [AI Assistant] (System): [Network Error. Falling back to offline mode] I'm not connected to the internet/Gemini right now, but I recorded your input: 'who is our prime minister'.
+[2026-06-19 13:09:04] [User] (Keyboard): tell me a joke
+[2026-06-19 13:09:04] [AI Assistant] (System): [Network Error. Falling back to offline mode] Why did the computer go to the doctor? It had a virus!
+[2026-06-19 13:09:12] [User] (Keyboard): 2+4
+[2026-06-19 13:09:13] [AI Assistant] (System): [Network Error. Falling back to offline mode] Interesting! As an offline chatbot, I can't look that up, but I can tell you a joke or calculate numbers. Just ask!

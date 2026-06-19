@@ -1,0 +1,9 @@
+# Ignore local environment variables (keeps API keys safe from GitHub)
+.env
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# Ignore conversation log files (keep your chat histories private)
+logs/
